@@ -1,11 +1,4 @@
-Traceback (most recent call last):
-  File "/home/runner/work/aforo-satelital/aforo-satelital/estimar_hoy.py", line 184, in <module>
-    main(sys.argv[1] if len(sys.argv) > 1 else "altos_de_medina")
-  File "/home/runner/work/aforo-satelital/aforo-satelital/estimar_hoy.py", line 130, in main
-    met = clima_reciente(potreros)
-          ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/aforo-satelital/aforo-satelital/estimar_hoy.py", line 39, in clima_reciente
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=6.395&longitude=-75.544&past_days=92&forecast_days=1&daily=precipitation_sum%2Ctemperature_2m_mean%2Ctemperature_2m_min%2Cet0_fao_evapotranspiration%2Cshortwave_radiation_sum&timezone=America%2FBogota
+s2: 10 escenas recientes, 221 potreros con dato
+s1: 3 escenas recientes, 220 potreros con dato
+l: 2 escenas recientes, 35 potreros con dato
+Estimación de hoy: LA POSADA 1.83 kg (sin_memoria), MANGA GRANDE 1.95 kg (sin_memoria), PARAISO 1.72 kg (sin_memoria), PIONEROS 1.96 kg (sin_memoria)
