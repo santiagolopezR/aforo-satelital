@@ -1,4 +1,4 @@
 s2: 9 escenas recientes, 221 potreros con dato
 s1: 3 escenas recientes, 220 potreros con dato
-l: 0 escenas recientes, 0 potreros con dato
-Estimación de hoy: LA POSADA 1.87 kg (sin_memoria), MANGA GRANDE 1.84 kg (sin_memoria), PARAISO 1.71 kg (sin_memoria), PIONEROS 1.81 kg (sin_memoria)
+l: 2 escenas recientes, 11 potreros con dato
+Estimación de hoy: LA POSADA 1.81 kg (sin_memoria), MANGA GRANDE 1.78 kg (sin_memoria), PARAISO 1.71 kg (sin_memoria), PIONEROS 1.76 kg (sin_memoria)
